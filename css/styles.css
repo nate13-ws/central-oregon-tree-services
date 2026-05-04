@@ -644,3 +644,233 @@ section { padding: 4.5rem 0; }
   font-size: 1.1rem;
   margin-bottom: 2rem;
 }
+
+/* ============================================
+   SERVICE PAGES
+   ============================================ */
+.breadcrumbs {
+  font-size: 0.9rem;
+  color: #6B6B66;
+  padding: 1rem 0 0.25rem;
+}
+.breadcrumbs a {
+  color: #1F3D2C;
+  font-weight: 500;
+}
+.breadcrumbs span.sep {
+  margin: 0 0.4rem;
+  color: #C5BFB1;
+}
+.breadcrumbs span.current {
+  color: #6B6B66;
+}
+
+.service-hero {
+  position: relative;
+  background: #1F2A1F;
+  color: #FAF7F2;
+  overflow: hidden;
+}
+.service-hero .hero-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+}
+.service-hero .hero-content {
+  position: relative;
+  z-index: 1;
+  padding: 4rem 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.service-hero .section-eyebrow {
+  color: #E89570;
+}
+.service-hero h1 {
+  color: #FAF7F2;
+  font-size: clamp(2rem, 4.5vw, 3.2rem);
+  max-width: 800px;
+  margin-bottom: 1rem;
+}
+.service-hero p.lede {
+  color: #E8E2D5;
+  font-size: clamp(1.05rem, 2vw, 1.2rem);
+  max-width: 700px;
+  margin-bottom: 1.75rem;
+  line-height: 1.55;
+}
+
+.prose {
+  max-width: 760px;
+  margin: 0 auto;
+}
+.prose p {
+  margin-bottom: 1.25rem;
+  color: #2A2A2A;
+}
+.prose h2 {
+  margin-top: 2.75rem;
+  margin-bottom: 1rem;
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+}
+.prose h3 {
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+}
+.prose ul, .prose ol {
+  margin: 0 0 1.25rem 1.5rem;
+}
+.prose li {
+  margin-bottom: 0.5rem;
+}
+.prose a {
+  color: #1F3D2C;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.prose a:hover { color: #C44510; }
+
+.split-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+@media (max-width: 768px) {
+  .split-content { grid-template-columns: 1fr; gap: 2rem; }
+}
+.split-content img {
+  border-radius: 6px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  width: 100%;
+  height: auto;
+}
+
+.checklist {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.65rem;
+  margin: 1rem 0 1.5rem;
+}
+.checklist li {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  line-height: 1.55;
+}
+.checklist li::before {
+  content: '';
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  margin-top: 0.2rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231F3D2C' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+  margin: 2rem 0;
+}
+.pricing-card {
+  background: #FFFFFF;
+  border: 1px solid #E8E2D5;
+  border-radius: 6px;
+  padding: 1.5rem;
+}
+.pricing-card h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.4rem;
+  margin-top: 0;
+}
+.pricing-card .price {
+  font-family: 'Roboto Slab', serif;
+  font-size: 1.4rem;
+  color: #C44510;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+.pricing-card p {
+  color: #5C5C57;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.cta-banner {
+  background: #1F3D2C;
+  color: #FAF7F2;
+  padding: 3rem 1.5rem;
+  border-radius: 8px;
+  text-align: center;
+  margin: 3rem 0;
+}
+.cta-banner h2 {
+  color: #FAF7F2;
+  margin-bottom: 0.75rem;
+}
+.cta-banner p {
+  color: #C5D0BD;
+  margin: 0 auto 1.5rem;
+  max-width: 600px;
+}
+.cta-banner-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.related-section { background: #F0EBE0; }
+
+.figure-full {
+  margin: 2rem 0;
+}
+.figure-full img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+}
+.figure-full figcaption {
+  font-size: 0.85rem;
+  color: #6B6B66;
+  font-style: italic;
+  margin-top: 0.5rem;
+  text-align: center;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin: 1.5rem 0;
+}
+.feature-item h3 {
+  margin-bottom: 0.5rem;
+  color: #1F2A1F;
+}
+.feature-item p {
+  color: #5C5C57;
+  margin: 0;
+}
+
+.callout {
+  background: #FFF8EE;
+  border-left: 4px solid #C44510;
+  padding: 1.25rem 1.5rem;
+  border-radius: 0 6px 6px 0;
+  margin: 1.75rem 0;
+  font-size: 1rem;
+  color: #2A2A2A;
+}
+.callout strong {
+  color: #1F2A1F;
+  display: block;
+  margin-bottom: 0.25rem;
+  font-family: 'Roboto Slab', serif;
+}
